@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Clear Notebook Code"
+  short_description: "Build clear, debuggable notebook code"
+  default_prompt: "Use $write-clear-notebook-code to implement or refactor this notebook with small purpose-driven cells and clear function contracts."
